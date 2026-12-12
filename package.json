@@ -1,0 +1,43 @@
+{
+  "name": "holofoil",
+  "version": "0.1.0",
+  "description": "273 holographic, foil, prism, glitter and other light-reactive finishes for cards, badges and any element. No images, no dependencies, works in plain HTML, React, Vue and Svelte.",
+  "keywords": ["holographic", "holo", "foil", "trading card", "card effect", "shiny", "glitter", "prism", "tilt", "css effect", "badge", "react", "vue", "svelte", "web component"],
+  "author": "Akshit Tiwari (https://akshittiwari.cv)",
+  "license": "MIT",
+  "repository": { "type": "git", "url": "git+https://github.com/AkshitTiwarii/holofoil.git" },
+  "homepage": "https://github.com/AkshitTiwarii/holofoil#readme",
+  "bugs": { "url": "https://github.com/AkshitTiwarii/holofoil/issues" },
+  "type": "module",
+  "sideEffects": ["./src/index.js", "./src/element.js", "./src/auto.js", "./src/react.js", "./src/vue.js", "./src/svelte.js", "./src/finishes/index.js", "./dist/*.js", "./dist/*.css"],
+  "main": "./src/index.js",
+  "module": "./src/index.js",
+  "types": "./types/index.d.ts",
+  "unpkg": "./dist/holofoil.auto.min.js",
+  "jsdelivr": "./dist/holofoil.auto.min.js",
+  "bin": { "holofoil": "bin/holofoil.js" },
+  "exports": {
+    ".": { "types": "./types/index.d.ts", "default": "./src/index.js" },
+    "./lite": { "types": "./types/lite.d.ts", "default": "./src/lite.js" },
+    "./element": { "types": "./types/element.d.ts", "default": "./src/element.js" },
+    "./auto": { "types": "./types/auto.d.ts", "default": "./src/auto.js" },
+    "./react": { "types": "./types/react.d.ts", "default": "./src/react.js" },
+    "./vue": { "types": "./types/vue.d.ts", "default": "./src/vue.js" },
+    "./svelte": { "types": "./types/svelte.d.ts", "default": "./src/svelte.js" },
+    "./kit": { "types": "./types/kit.d.ts", "default": "./src/kit.js" },
+    "./finishes/*": { "types": "./types/finishes.d.ts", "default": "./src/finishes/*.js" },
+    "./css": "./dist/holofoil.css",
+    "./css/*": "./dist/css/*.css",
+    "./package.json": "./package.json"
+  },
+  "files": ["src", "dist", "types", "bin", "README.md", "LICENSE", "CHANGELOG.md"],
+  "scripts": {
+    "build": "node tools/build.mjs",
+    "test": "node --test test/*.test.js",
+    "prepublishOnly": "npm test && npm run build"
+  },
+  "peerDependencies": { "react": ">=17", "vue": ">=3", "svelte": ">=3" },
+  "peerDependenciesMeta": { "react": { "optional": true }, "vue": { "optional": true }, "svelte": { "optional": true } },
+  "devDependencies": { "@resvg/resvg-js": "^2.6.2", "esbuild": "^0.28.0" },
+  "engines": { "node": ">=18" }
+}
