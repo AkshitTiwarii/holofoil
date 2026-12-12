@@ -1,4 +1,20 @@
-# Holofoil
+<p align="center">
+  <img src=".github/assets/banner.svg" alt="Holofoil. Holographic and foil finishes for any element." width="100%">
+</p>
+
+<p align="center">
+  <a href="https://github.com/AkshitTiwarii/holofoil/blob/main/package.json"><img alt="zero dependencies" src="https://img.shields.io/badge/dependencies-0-e9c46a?style=flat-square&labelColor=0d0d0f"></a>
+  <a href="https://github.com/AkshitTiwarii/holofoil/tree/main/types"><img alt="TypeScript types included" src="https://img.shields.io/badge/types-included-e9c46a?style=flat-square&labelColor=0d0d0f&logo=typescript&logoColor=white"></a>
+  <a href="https://github.com/AkshitTiwarii/holofoil/blob/main/LICENSE"><img alt="MIT licence" src="https://img.shields.io/github/license/AkshitTiwarii/holofoil?style=flat-square&labelColor=0d0d0f&color=e9c46a"></a>
+  <a href="https://github.com/AkshitTiwarii/holofoil/stargazers"><img alt="GitHub stars" src="https://img.shields.io/github/stars/AkshitTiwarii/holofoil?style=flat-square&labelColor=0d0d0f&color=e9c46a&logo=github&logoColor=white"></a>
+  <a href="https://github.com/sponsors/AkshitTiwarii"><img alt="Sponsor on GitHub" src="https://img.shields.io/badge/sponsor-%E2%99%A5-e9c46a?style=flat-square&labelColor=0d0d0f&logo=githubsponsors&logoColor=white"></a>
+</p>
+
+<p align="center">
+  <a href="https://holofoil-site.vercel.app"><b>Website</b></a>&nbsp;&nbsp;&middot;&nbsp;&nbsp;
+  <a href="https://github.com/AkshitTiwarii/holofoil/issues"><b>Issues</b></a>&nbsp;&nbsp;&middot;&nbsp;&nbsp;
+  <a href="https://github.com/sponsors/AkshitTiwarii"><b>Sponsor</b></a>
+</p>
 
 273 light-reactive finishes for cards, badges and anything else on a page. Holographic bars, metal foil, cracked ice, glitter, galaxy, pearl, chrome, engraved lines, security holograms, gloss, neon and cloth.
 
@@ -170,6 +186,10 @@ npm install
 npm test          # the library's tests
 npm run build     # dist/: the CSS files and the scripts for a script tag
 ```
+
+## Support
+
+If Holofoil makes your cards shine, you can support the work by [sponsoring me on GitHub](https://github.com/sponsors/AkshitTiwarii). A star on this repository also helps other people find it, and bug reports and ideas are welcome in the [issues](https://github.com/AkshitTiwarii/holofoil/issues).
 
 ## License
 
