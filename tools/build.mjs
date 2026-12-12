@@ -1,9 +1,10 @@
 // Builds dist/: one CSS file for the whole catalogue, one per family, and two scripts for a <script> tag.
 import { mkdirSync, writeFileSync, rmSync } from 'node:fs';
 import { createRequire } from 'node:module';
+import { fileURLToPath } from 'node:url';
 import { buildCss, families, listFinishes } from '../src/index.js';
 
-const root = new URL('..', import.meta.url).pathname;
+const root = fileURLToPath(new URL('..', import.meta.url));
 const require = createRequire(import.meta.url);
 const esbuild = require('esbuild');
 

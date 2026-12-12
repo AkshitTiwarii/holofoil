@@ -4,6 +4,7 @@
 import zlib from 'node:zlib';
 import fs from 'node:fs';
 import { createRequire } from 'node:module';
+import { pathToFileURL } from 'node:url';
 import { textureSvg } from '../src/textures.js';
 const require = createRequire(import.meta.url);
 const { Resvg } = require('@resvg/resvg-js');
@@ -172,7 +173,7 @@ export function sheet(finishes, file, o = {}) {
   finishes.forEach((f, i) => { const a = ARTS[Array.isArray(art) ? art[i % art.length] : art]; const c = renderCard(f, a, w, h, o); const ox = gap + (i % cols) * (w + gap), oy = gap + Math.floor(i / cols) * (h + gap); for (let y = 0; y < h; y++) buf.set(c.subarray(y * w * 3, (y + 1) * w * 3), ((oy + y) * W + ox) * 3); });
   fs.writeFileSync(file, png(buf, W, H)); return file;
 }
-if (import.meta.url === `file://${process.argv[1]}`) {
+if (process.argv[1] && import.meta.url === pathToFileURL(process.argv[1]).href) {
   const { listFinishes } = await import('../src/index.js');
   const [fam, out = '/tmp/hf-sheet.png', art = '0', px = '0.3', py = '-0.25', on = '1'] = process.argv.slice(2);
   const list = listFinishes().filter((f) => f.family === fam || fam === 'all' || fam.split(',').includes(f.id));

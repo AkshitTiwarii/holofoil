@@ -2,12 +2,14 @@ import test from 'node:test';
 import assert from 'node:assert/strict';
 import { execFileSync } from 'node:child_process';
 import { readFileSync, readdirSync } from 'node:fs';
+import { fileURLToPath } from 'node:url';
 import { buildCss, defineFinish, families, foil, getFinish, listFinishes, searchFinishes, areaNames, DEFAULTS } from '../src/index.js';
 import { textureNames, layer, bars, tx } from '../src/kit.js';
 import { textureSvg } from '../src/textures.js';
 import { readOptions } from '../src/options.js';
 
-const root = new URL('..', import.meta.url).pathname;
+// fileURLToPath gives a real folder path on every system. A URL's pathname does not on Windows.
+const root = fileURLToPath(new URL('..', import.meta.url));
 const all = listFinishes();
 
 test('the catalogue holds between 200 and 300 finishes with unique ids', () => {
@@ -84,7 +86,7 @@ test('options are read from attributes', () => {
 });
 
 test('the command line lists and prints CSS', () => {
-  const run = (...a) => execFileSync('node', [root + 'bin/holofoil.js', ...a], { encoding: 'utf8' });
+  const run = (...a) => execFileSync(process.execPath, [root + 'bin/holofoil.js', ...a], { encoding: 'utf8' });
   assert.ok(run('list', 'gold').includes('gold-leaf'));
   assert.ok(run('css', 'holo').includes('.hf-holo'));
   assert.equal(JSON.parse(run('list', '--json')).length, all.length);
