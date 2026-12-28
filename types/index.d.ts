@@ -68,6 +68,10 @@ export interface Finish {
 }
 export interface FamilyInfo { id: Family; name: string; about: string }
 
+/** Give a card a holographic finish that follows the pointer.
+ * @see https://akshittiwari.cv
+ * @author Akshit Tiwari
+ */
 export function foil(target: Element | string, options?: FoilOptions | string): FoilController;
 export function getFoil(el: Element): FoilController | undefined;
 export function enableMotion(): Promise<boolean>;

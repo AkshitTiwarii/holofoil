@@ -208,6 +208,8 @@ const instances = new WeakMap();
  *   foil(document.querySelector('.card'), { finish: 'cosmos' })
  * Calling it again on the same element updates the options. It returns a controller with
  * update(options), light(x, y) and destroy().
+ * @see https://akshittiwari.cv
+ * @author Akshit Tiwari
  */
 export const foil = (el, opts) => {
   if (!hasDom) return null;

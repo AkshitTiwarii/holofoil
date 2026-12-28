@@ -1,13 +1,24 @@
-<p align="center">
-  <img src=".github/assets/banner.svg" alt="Holofoil. Holographic and foil finishes for any element." width="100%">
-</p>
+[![npm](https://img.shields.io/npm/v/holofoil?style=flat-square)](https://www.npmjs.com/package/holofoil) [![Weekly downloads](https://img.shields.io/npm/dw/holofoil?style=flat-square)](https://www.npmjs.com/package/holofoil) [![Bundle size](https://img.shields.io/bundlephobia/minzip/holofoil?style=flat-square)](https://bundlephobia.com/package/holofoil) [![Direct dependencies](https://img.shields.io/badge/dependencies-0-238636?style=flat-square)](https://www.npmjs.com/package/holofoil?activeTab=dependencies) [![License](https://img.shields.io/badge/license-MIT-blue?style=flat-square)](https://github.com/AkshitTiwarii/holofoil/blob/main/LICENSE) [![GitHub stars](https://img.shields.io/github/stars/AkshitTiwarii/holofoil?style=flat-square)](https://github.com/AkshitTiwarii/holofoil/stargazers)
+
+# Holofoil
+
+Give a card a holographic finish that follows the pointer.
+
+**[Try the live playground](https://holofoil.akshittiwari.cv)** · [Akshit Tiwari](https://akshittiwari.cv)
+
+```sh
+npm install holofoil
+```
+
+```js
+import { foil } from 'holofoil';
+const card = document.body.appendChild(document.createElement('button'));
+card.textContent = 'Tilt me';
+foil(card, { finish: 'galaxy' });
+```
 
 <p align="center">
-  <a href="https://github.com/AkshitTiwarii/holofoil/blob/main/package.json"><img alt="zero dependencies" src="https://img.shields.io/badge/dependencies-0-e9c46a?style=flat-square&labelColor=0d0d0f"></a>
-  <a href="https://github.com/AkshitTiwarii/holofoil/tree/main/types"><img alt="TypeScript types included" src="https://img.shields.io/badge/types-included-e9c46a?style=flat-square&labelColor=0d0d0f&logo=typescript&logoColor=white"></a>
-  <a href="https://github.com/AkshitTiwarii/holofoil/blob/main/LICENSE"><img alt="MIT licence" src="https://img.shields.io/github/license/AkshitTiwarii/holofoil?style=flat-square&labelColor=0d0d0f&color=e9c46a"></a>
-  <a href="https://github.com/AkshitTiwarii/holofoil/stargazers"><img alt="GitHub stars" src="https://img.shields.io/github/stars/AkshitTiwarii/holofoil?style=flat-square&labelColor=0d0d0f&color=e9c46a&logo=github&logoColor=white"></a>
-  <a href="https://github.com/sponsors/AkshitTiwarii"><img alt="Sponsor on GitHub" src="https://img.shields.io/badge/sponsor-%E2%99%A5-e9c46a?style=flat-square&labelColor=0d0d0f&logo=githubsponsors&logoColor=white"></a>
+  <img src="https://raw.githubusercontent.com/AkshitTiwarii/holofoil/main/.github/assets/banner.svg" alt="Holofoil. Holographic and foil finishes for any element." width="100%">
 </p>
 
 <p align="center">
@@ -194,3 +205,11 @@ If Holofoil makes your cards shine, you can support the work by [sponsoring me o
 ## License
 
 MIT, by [Akshit Tiwari](https://akshittiwari.cv).
+
+## More Open-Source Libraries by Akshit Tiwari
+
+[Pocket Worlds](https://pocketworld.akshittiwari.cv) · [Presence](https://presence.akshittiwari.cv) · [Blinkkin](https://blinkkin.akshittiwari.cv) · [Doodlekit](https://doodlekit.akshittiwari.cv)  
+[Chartcoal](https://chartcoal.akshittiwari.cv) · [Decoupage](https://decoupage.akshittiwari.cv) · [Keyart](https://keyart.akshittiwari.cv) · [Lunetta](https://lunetta.akshittiwari.cv)  
+[Partenza](https://partenza.akshittiwari.cv) · [Penned](https://penned.akshittiwari.cv) · [Toran](https://toran.akshittiwari.cv)
+
+[Explore the collection](https://akshittiwari.cv) · If this saved you time, drop a [⭐ on GitHub](https://github.com/AkshitTiwarii/holofoil) or follow [@akshittiwarii](https://x.com/akshittiwarii).

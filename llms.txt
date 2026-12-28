@@ -1,0 +1,56 @@
+# holofoil
+
+> Give a card a holographic finish that follows the pointer.
+
+Zero direct runtime dependencies. Peers: react >=17 (optional), vue >=3 (optional), svelte >=3 (optional).
+
+Vanilla JavaScript / HTML. Use the DOM API after mount in React, Vue or Svelte. Entry points: holofoil/element, holofoil/react, holofoil/vue, holofoil/svelte.
+
+## Install
+
+```sh
+npm install holofoil
+```
+
+## Quick start
+
+```js
+import { foil } from 'holofoil';
+const card = document.body.appendChild(document.createElement('button'));
+card.textContent = 'Tilt me';
+foil(card, { finish: 'galaxy' });
+```
+
+## API
+
+```ts
+export function foil(target: Element | string, options?: FoilOptions | string): FoilController;
+export interface FoilOptions {
+  finish?: string;
+  intensity?: number;
+  glare?: number;
+  tilt?: number;
+  scale?: number;
+  rest?: number;
+  light?: [number, number];
+  idle?: Idle;
+  hue?: number;
+  area?: Area;
+  mask?: string;
+  solid?: boolean;
+  base?: string;
+  under?: boolean;
+  perspective?: number;
+  ease?: number;
+  gyro?: boolean;
+  reverse?: boolean;
+}
+```
+
+See ./types/index.d.ts for referenced types and overloads.
+
+## Links
+
+- [Playground and docs](https://holofoil.akshittiwari.cv)
+- [GitHub](https://github.com/AkshitTiwarii/holofoil)
+- [Akshit Tiwari](https://akshittiwari.cv)

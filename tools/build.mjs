@@ -14,7 +14,8 @@ const all = buildCss();
 writeFileSync(root + 'dist/holofoil.css', all);
 for (const fam of families) writeFileSync(`${root}dist/css/${fam.id}.css`, buildCss(listFinishes().filter((f) => f.family === fam.id)));
 
-const common = { bundle: true, minify: true, format: 'iife', target: 'es2019', legalComments: 'none' };
+const banner = { js: '/*! holofoil | MIT License | Akshit Tiwari (https://akshittiwari.cv) */' };
+const common = { banner, bundle: true, minify: true, format: 'iife', target: 'es2019', legalComments: 'none' };
 await esbuild.build({ ...common, entryPoints: [root + 'src/index.js'], globalName: 'Holofoil', outfile: root + 'dist/holofoil.min.js' });
 await esbuild.build({ ...common, entryPoints: [root + 'tools/auto-entry.js'], globalName: 'Holofoil', outfile: root + 'dist/holofoil.auto.min.js' });
 console.log(`dist/holofoil.css ${(all.length / 1024).toFixed(0)} kB, ${listFinishes().length} finishes in ${families.length} families.`);
