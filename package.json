@@ -19,14 +19,14 @@
   "author": {
     "name": "Akshit Tiwari",
     "email": "akshittiwari29@gmail.com",
-    "url": "https://akshittiwari.cv"
+    "url": "https://akshittiwari.cv/libraries/holofoil"
   },
   "license": "MIT",
   "repository": {
     "type": "git",
     "url": "git+https://github.com/AkshitTiwarii/holofoil.git"
   },
-  "homepage": "https://holofoil.akshittiwari.cv",
+  "homepage": "https://akshittiwari.cv/libraries/holofoil",
   "bugs": {
     "url": "https://github.com/AkshitTiwarii/holofoil/issues"
   },
@@ -89,7 +89,11 @@
     },
     "./css": "./dist/holofoil.css",
     "./css/*": "./dist/css/*.css",
-    "./package.json": "./package.json"
+    "./package.json": "./package.json",
+    "./credit": {
+      "types": "./credit.d.mts",
+      "default": "./credit.mjs"
+    }
   },
   "files": [
     "src",
@@ -99,7 +103,9 @@
     "README.md",
     "LICENSE",
     "CHANGELOG.md",
-    "llms.txt"
+    "llms.txt",
+    "credit.mjs",
+    "credit.d.mts"
   ],
   "scripts": {
     "build": "node tools/build.mjs",
@@ -136,7 +142,7 @@
     },
     {
       "type": "individual",
-      "url": "https://akshittiwari.cv"
+      "url": "https://akshittiwari.cv/libraries/holofoil"
     }
   ]
 }

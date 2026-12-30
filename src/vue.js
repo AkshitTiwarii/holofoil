@@ -1,3 +1,4 @@
+/*! holofoil v0.1.1 | MIT License | https://akshittiwari.cv */
 // Vue 3: the v-foil directive, the <Holofoil> component, or app.use(HolofoilPlugin) for both.
 import { defineComponent, h, onBeforeUnmount, onMounted, ref, watch } from 'vue';
 import { foil, getFoil } from './core.js';

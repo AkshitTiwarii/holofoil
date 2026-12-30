@@ -22,7 +22,7 @@ foil(card, { finish: 'galaxy' });
 </p>
 
 <p align="center">
-  <a href="https://holofoil-site.vercel.app"><b>Website</b></a>&nbsp;&nbsp;&middot;&nbsp;&nbsp;
+  <a href="https://akshittiwari.cv/libraries/holofoil"><b>Website</b></a>&nbsp;&nbsp;&middot;&nbsp;&nbsp;
   <a href="https://github.com/AkshitTiwarii/holofoil/issues"><b>Issues</b></a>&nbsp;&nbsp;&middot;&nbsp;&nbsp;
   <a href="https://github.com/sponsors/AkshitTiwarii"><b>Sponsor</b></a>
 </p>
@@ -213,3 +213,29 @@ MIT, by [Akshit Tiwari](https://akshittiwari.cv).
 [Partenza](https://partenza.akshittiwari.cv) · [Penned](https://penned.akshittiwari.cv) · [Toran](https://toran.akshittiwari.cv)
 
 [Explore the collection](https://akshittiwari.cv) · If this saved you time, drop a [⭐ on GitHub](https://github.com/AkshitTiwarii/holofoil) or follow [@akshittiwarii](https://x.com/akshittiwarii).
+
+[Canonical documentation](https://akshittiwari.cv/libraries/holofoil) · [Community showcase](https://akshittiwari.cv/showcase)
+
+## Attribution (Optional)
+
+Visible credit is off by default. No backlink is required. Keep the MIT notice when redistributing code.
+
+Import the helper only if needed. Give the host `position: relative` and enough room in the lower right.
+
+```js
+import { createCredit } from 'holofoil/credit'
+const credit = createCredit({ showCredit: true })
+if (credit) host.append(credit)
+// On unmount
+credit?.remove()
+```
+
+## Colophon / Credit Snippet
+
+```md
+Built with [Holofoil](https://akshittiwari.cv/libraries/holofoil)
+```
+
+```html
+Built with <a href="https://akshittiwari.cv/libraries/holofoil">Holofoil</a>
+```

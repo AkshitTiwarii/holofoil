@@ -1,3 +1,4 @@
+/*! holofoil v0.1.1 | MIT License | https://akshittiwari.cv */
 // React: <Holofoil finish="galaxy" className="card">...</Holofoil> or the useFoil() hook.
 import { createElement, forwardRef, useEffect, useImperativeHandle, useRef } from 'react';
 import { foil } from './core.js';

@@ -54,3 +54,5 @@ See ./types/index.d.ts for referenced types and overloads.
 - [Playground and docs](https://holofoil.akshittiwari.cv)
 - [GitHub](https://github.com/AkshitTiwarii/holofoil)
 - [Akshit Tiwari](https://akshittiwari.cv)
+
+[Canonical documentation](https://akshittiwari.cv/libraries/holofoil) · [Community showcase](https://akshittiwari.cv/showcase)

@@ -1,3 +1,4 @@
+/*! holofoil v0.1.1 | MIT License | https://akshittiwari.cv */
 // Drop-in mode: every element with data-holofoil gets a finish, also elements added later.
 //   <div data-holofoil="gold-leaf" data-foil-tilt="8">...</div>
 import { foil, getFoil } from './core.js';

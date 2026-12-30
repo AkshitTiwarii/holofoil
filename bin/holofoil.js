@@ -1,4 +1,5 @@
 #!/usr/bin/env node
+/*! holofoil v0.1.1 | MIT License | https://akshittiwari.cv */
 // holofoil list [family or search words]   show the finishes
 // holofoil families                        show the families
 // holofoil css <name...> [--out file]      write plain CSS for some finishes, or for all of them with --all

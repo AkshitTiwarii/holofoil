@@ -1,3 +1,4 @@
+/*! holofoil v0.1.1 | MIT License | https://akshittiwari.cv */
 // Building blocks for finishes: palettes, gradients, light and layers.
 // A finish is up to four stacked layers. Each layer is a set of background images
 // that are blended together, filtered, and then blended onto the card underneath.

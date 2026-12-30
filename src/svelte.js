@@ -1,3 +1,4 @@
+/*! holofoil v0.1.1 | MIT License | https://akshittiwari.cv */
 // Svelte: <div use:foil={{ finish: 'galaxy' }}> or <div use:foil={'galaxy'}>. Works in Svelte 3, 4 and 5.
 import { foil as mount } from './core.js';
 import './finishes/index.js';

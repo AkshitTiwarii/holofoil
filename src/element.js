@@ -1,3 +1,4 @@
+/*! holofoil v0.1.1 | MIT License | https://akshittiwari.cv */
 // <holo-foil finish="galaxy">...</holo-foil>, a custom element that works in plain HTML and in every framework.
 import { foil, getFoil, DEFAULTS } from './core.js';
 import './finishes/index.js';
